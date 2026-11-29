@@ -773,6 +773,7 @@
 ## Tree
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
@@ -784,6 +785,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
 |  |
@@ -848,6 +850,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [1254-number-of-closed-islands](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Monotonic Queue
