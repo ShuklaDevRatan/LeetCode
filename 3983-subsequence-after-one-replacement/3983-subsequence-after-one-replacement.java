@@ -1,64 +1,29 @@
-import java.util.Arrays;
-
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
 
-        int n = s.length();
-        int m = t.length();
+        if (s.length() > t.length()) {
+            return false;
+        }
 
-        int[] left = new int[n];
-        int[] right = new int[n];
-
-        Arrays.fill(left, -1);
-        Arrays.fill(right, -1);
-
-        // Left to Right Matching
+        int i = 0;
         int j = 0;
+        int m = s.length();
 
-        for (int i = 0; i < n; i++) {
+        for (int k = 0; k < t.length(); k++) {
 
-            while (j < m && s.charAt(i) != t.charAt(j)) {
+            char ch = t.charAt(k);
+
+            if (s.charAt(i) == ch) {
+                i++;
+            }
+
+            i = Math.max(i, j + 1);
+
+            if (s.charAt(j) == ch) {
                 j++;
             }
 
-            if (j == m) break;
-
-            left[i] = j;
-            j++;
-        }
-
-        // Already a subsequence
-        if (left[n - 1] != -1) {
-            return true;
-        }
-
-        // Right to Left Matching
-        j = m - 1;
-
-        for (int i = n - 1; i >= 0; i--) {
-
-            while (j >= 0 && s.charAt(i) != t.charAt(j)) {
-                j--;
-            }
-
-            if (j < 0) break;
-
-            right[i] = j;
-            j--;
-        }
-
-        // Try replacing each character
-        for (int i = 0; i < n; i++) {
-
-            int before = (i == 0) ? -1 : left[i - 1];
-
-            int after = (i == n - 1) ? m : right[i + 1];
-
-            if (i > 0 && before == -1) continue;
-
-            if (i < n - 1 && after == -1) continue;
-
-            if (after - before >= 2) {
+            if (i == m || j == m) {
                 return true;
             }
         }
