@@ -1,19 +1,13 @@
 class Solution {
     public int numIdenticalPairs(int[] nums) {
+        int[] count = new int[101];
+        int goodPairs = 0;
 
-        int count = 0;
-
-        for (int i = 0; i < nums.length; i++) {
-
-            for (int j = i + 1; j < nums.length; j++) {
-
-                if (nums[i] == nums[j]) {
-                    count++;
-                }
-
-            }
+        for (int num : nums) {
+            goodPairs += count[num];
+            count[num]++;
         }
 
-        return count;
+        return goodPairs;
     }
 }
