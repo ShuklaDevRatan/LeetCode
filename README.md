@@ -105,6 +105,7 @@
 | [1901-find-a-peak-element-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [1920-build-array-from-permutation](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/ShuklaDevRatan/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2029-stone-game-ix](https://github.com/ShuklaDevRatan/LeetCode/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ShuklaDevRatan/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -597,6 +598,7 @@
 | [1260-shift-2d-grid](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1901-find-a-peak-element-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2965-find-missing-and-repeated-values](https://github.com/ShuklaDevRatan/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Counting
 |  |
@@ -827,6 +829,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -909,6 +912,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Monotonic Queue
 |  |
 | ------- |
