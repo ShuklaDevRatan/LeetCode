@@ -226,6 +226,7 @@
 | [0507-perfect-number](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1201-ugly-number-iii) |
@@ -555,6 +556,7 @@
 | [0231-power-of-two](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -845,6 +847,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
@@ -933,6 +936,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0199-binary-tree-right-side-view) |
+| [0672-bulb-switcher-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
