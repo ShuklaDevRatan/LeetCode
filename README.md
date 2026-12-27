@@ -267,6 +267,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3945-digit-frequency-score) |
 ## Two Pointers
 |  |
@@ -366,6 +367,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3838-weighted-word-mapping](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -589,6 +591,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/ShuklaDevRatan/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
 ## Union-Find
 |  |
