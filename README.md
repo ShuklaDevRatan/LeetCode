@@ -996,4 +996,8 @@
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
