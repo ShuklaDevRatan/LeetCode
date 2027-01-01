@@ -433,6 +433,7 @@
 | [0162-find-peak-element](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -1000,4 +1001,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ShuklaDevRatan/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ShuklaDevRatan/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
